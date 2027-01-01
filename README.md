@@ -16,48 +16,25 @@ https://www.amazon.co.jp/kindle-dbs/entity/author/B004LVKWZ2
 
 ## 公開しているリポジトリ
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/TakayukiIkarashi/SQLServer.SampleScript"><img src="docs/img/card-SQLServer.SampleScript.png" alt="SQLServer SampleScript" width="100%"></a><br>
-<b><a href="https://github.com/TakayukiIkarashi/SQLServer.SampleScript">SQLServer.SampleScript</a></b><br>著書の SQL Server サンプル集
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/TakayukiIkarashi/ODBCConnector"><img src="docs/img/card-ODBCConnector.png" alt="ODBCConnector" width="100%"></a><br>
-<b><a href="https://github.com/TakayukiIkarashi/ODBCConnector">ODBCConnector</a></b><br>ODBC でつないで SQL を流す GUI ツール
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/TakayukiIkarashi/vbSpec"><img src="docs/img/card-vbSpec.png" alt="vbSpec" width="100%"></a><br>
-<b><a href="https://github.com/TakayukiIkarashi/vbSpec">vbSpec</a></b><br>VB6 のコメントから仕様書を作る
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/TakayukiIkarashi/PC.Management.Ledger.in.Excel"><img src="docs/img/card-PC.Management.Ledger.in.Excel.png" alt="ExcelでPC管理台帳" width="100%"></a><br>
-<b><a href="https://github.com/TakayukiIkarashi/PC.Management.Ledger.in.Excel">PC.Management.Ledger.in.Excel</a></b><br>Excel の PC 管理台帳
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/TakayukiIkarashi/VBSTester"><img src="docs/img/card-VBSTester.png" alt="VBSTester" width="100%"></a><br>
-<b><a href="https://github.com/TakayukiIkarashi/VBSTester">VBSTester</a></b><br>VBScript の単体テスト
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/TakayukiIkarashi/NumberPlateReader"><img src="docs/img/card-NumberPlateReader.png" alt="NumberPlateReader" width="100%"></a><br>
-<b><a href="https://github.com/TakayukiIkarashi/NumberPlateReader">NumberPlateReader</a></b><br>ナンバープレートの読み取り
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/TakayukiIkarashi/OcrReader"><img src="docs/img/card-OcrReader.png" alt="OcrReader" width="100%"></a><br>
-<b><a href="https://github.com/TakayukiIkarashi/OcrReader">OcrReader</a></b><br>Windows OCR で画像を JSON に
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/TakayukiIkarashi/MSComm32Wrapper"><img src="docs/img/card-MSComm32Wrapper.png" alt="MSComm32Wrapper" width="100%"></a><br>
-<b><a href="https://github.com/TakayukiIkarashi/MSComm32Wrapper">MSComm32Wrapper</a></b><br>QR コードリーダー用の COM 部品
-</td>
-</tr>
-</table>
+<p align="center">
+<a href="https://github.com/TakayukiIkarashi/SQLServer.SampleScript"><img src="docs/img/card-SQLServer.SampleScript.png" alt="SQLServer SampleScript" width="49%"></a>
+<a href="https://github.com/TakayukiIkarashi/ODBCConnector"><img src="docs/img/card-ODBCConnector.png" alt="ODBCConnector" width="49%"></a>
+<a href="https://github.com/TakayukiIkarashi/vbSpec"><img src="docs/img/card-vbSpec.png" alt="vbSpec" width="49%"></a>
+<a href="https://github.com/TakayukiIkarashi/PC.Management.Ledger.in.Excel"><img src="docs/img/card-PC.Management.Ledger.in.Excel.png" alt="ExcelでPC管理台帳" width="49%"></a>
+<a href="https://github.com/TakayukiIkarashi/VBSTester"><img src="docs/img/card-VBSTester.png" alt="VBSTester" width="49%"></a>
+<a href="https://github.com/TakayukiIkarashi/NumberPlateReader"><img src="docs/img/card-NumberPlateReader.png" alt="NumberPlateReader" width="49%"></a>
+<a href="https://github.com/TakayukiIkarashi/OcrReader"><img src="docs/img/card-OcrReader.png" alt="OcrReader" width="49%"></a>
+<a href="https://github.com/TakayukiIkarashi/MSComm32Wrapper"><img src="docs/img/card-MSComm32Wrapper.png" alt="MSComm32Wrapper" width="49%"></a>
+</p>
+
+- [SQLServer.SampleScript](https://github.com/TakayukiIkarashi/SQLServer.SampleScript)：著書の SQL Server サンプル集
+- [ODBCConnector](https://github.com/TakayukiIkarashi/ODBCConnector)：ODBC でつないで SQL を流す GUI ツール
+- [vbSpec](https://github.com/TakayukiIkarashi/vbSpec)：VB6 のコメントから仕様書を作る
+- [PC.Management.Ledger.in.Excel](https://github.com/TakayukiIkarashi/PC.Management.Ledger.in.Excel)：Excel の PC 管理台帳
+- [VBSTester](https://github.com/TakayukiIkarashi/VBSTester)：VBScript の単体テスト
+- [NumberPlateReader](https://github.com/TakayukiIkarashi/NumberPlateReader)：ナンバープレートの読み取り
+- [OcrReader](https://github.com/TakayukiIkarashi/OcrReader)：Windows OCR で画像を JSON に
+- [MSComm32Wrapper](https://github.com/TakayukiIkarashi/MSComm32Wrapper)：QR コードリーダー用の COM 部品
 
 <sub>画像は、各リポジトリの README の表紙を縮めたものです。画像を押すと、そのリポジトリが開きます。</sub>
 
